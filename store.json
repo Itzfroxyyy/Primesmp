@@ -136,7 +136,7 @@
   "ranks": [
     {
       "name": "LORD",
-      "price": { "INR": 449, "USD": 4.99 },
+      "price": { "INR": 89, "USD": 0.90 },
       "colour": "yellow",
       "tagline": "A great starter rank with | exclusive cosmetic features.",
       "perks": [
@@ -156,7 +156,7 @@
     },
     {
       "name": "OVERLORD",
-      "price": { "INR": 749, "USD": 7.99 },
+      "price": { "INR": 129, "USD": 1.20 },
       "colour": "orange",
       "tagline": "The ultimate premium rank | with bonus rewards.",
       "perks": [
@@ -169,7 +169,7 @@
         "Meow Kill Sound",
         "Flame Elytra Trail",
         "Blood Harvester Effect",
-        "Monthly cosmetic crate"
+        "Party Limit: 32 Players"
       ],
       "featured": false,
       "badge": ""
