@@ -138,7 +138,7 @@
       "name": "LORD",
       "price": { "INR": 449, "USD": 4.99 },
       "colour": "yellow",
-      "tagline": "A perfect first step to support the server.",
+      "tagline": "A great starter rank with | exclusive cosmetic features.",
       "perks": [
         "Armor Trimmer",
         "Inghant Table",
@@ -155,49 +155,22 @@
       "badge": ""
     },
     {
-      "name": "VIP+",
+      "name": "OVERLORD",
       "price": { "INR": 749, "USD": 7.99 },
-      "colour": "#a855f7",
-      "tagline": "More homes, more commands, more fun.",
+      "colour": "orange",
+      "tagline": "The ultimate premium rank | with bonus rewards.",
       "perks": [
-        "Everything in VIP",
-        "5 extra /home slots",
-        "Access to /workbench and /enderchest",
-        "Priority queue when the server is full",
+        "Armor Trimmer",
+        "Inghant Table",
+        "Shulker Editor",
+        "Extra Kit Slots",
+        "gg Tag",
+        "Blood Moon Projectile",
+        "Meow Kill Sound",
+        "Flame Elytra Trail",
+        "Blood Harvester Effect",
         "Monthly cosmetic crate"
       ],
       "featured": false,
       "badge": ""
     },
-    {
-      "name": "MVP",
-      "price": { "INR": 899, "USD": 9.99 },
-      "colour": "blue",
-      "tagline": "Stand out everywhere you go.",
-      "perks": [
-        "Everything in VIP+",
-        "Exclusive MVP chat prefix",
-        "Custom join message",
-        "Extra claim blocks",
-        "MVP role in Discord"
-      ],
-      "featured": true,
-      "badge": "Best value"
-    },
-    {
-      "name": "GOD",
-      "price": { "INR": 1799, "USD": 19.99 },
-      "colour": "red",
-      "tagline": "The full package for serious players.",
-      "perks": [
-        "Everything in MVP",
-        "Unlimited /home slots",
-        "Cosmetic pet and particle trail",
-        "Early access to new features",
-        "Private support channel in Discord"
-      ],
-      "featured": false,
-      "badge": "Ultimate"
-    }
-  ]
-}
