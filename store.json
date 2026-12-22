@@ -174,4 +174,35 @@
       "featured": false,
       "badge": ""
     },
-   { 
+      {
+      "name": "MVP",
+      "price": { "INR": 899, "USD": 9.99 },
+      "colour": "blue",
+      "tagline": "Stand out everywhere you go.",
+      "perks": [
+        "Everything in VIP+",
+        "Exclusive MVP chat prefix",
+        "Custom join message",
+        "Extra claim blocks",
+        "MVP role in Discord"
+      ],
+      "featured": true,
+      "badge": "Best value"
+    },
+    {
+      "name": "GOD",
+      "price": { "INR": 1799, "USD": 19.99 },
+      "colour": "red",
+      "tagline": "The full package for serious players.",
+      "perks": [
+        "Everything in MVP",
+        "Unlimited /home slots",
+        "Cosmetic pet and particle trail",
+        "Early access to new features",
+        "Private support channel in Discord"
+      ],
+      "featured": false,
+      "badge": "Ultimate"
+    }
+  ]
+}
