@@ -135,15 +135,21 @@
 
   "ranks": [
     {
-      "name": "VIP",
+      "name": "LORD",
       "price": { "INR": 449, "USD": 4.99 },
-      "colour": "gold",
+      "colour": "yellow",
       "tagline": "A perfect first step to support the server.",
       "perks": [
-        "Coloured name in chat",
-        "2 extra /home slots",
-        "/fly in the lobby",
-        "VIP role in Discord"
+        "I✔ Armor Trimmer",
+        "I✔ Inghant Table",
+        "I✔ Shulker Editor",
+        "I✔ Extra Kit Slots",
+        "I✔ Rizz Tag",
+        "I✔ Blood Moon Projectile",
+        "I✔ Meow Kill Sound",
+        "I✔ Flame Elytra Trail",
+        "I✔ Blood Harvester Effect",
+        "LORD role in Discord"
       ],
       "featured": false,
       "badge": ""
